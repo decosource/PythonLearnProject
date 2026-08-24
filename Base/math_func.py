@@ -36,3 +36,7 @@ print(math.sqrt(49))
 
 print(math.sin(math.pi/2), math.cos(0),)
 #и прочая тригонометрия и константы
+
+fractional_part, integer_part = math.modf(23.75)
+print(f"Целая: {integer_part}, Дробная: {fractional_part}")
+#разделение целой и дробной части числа
