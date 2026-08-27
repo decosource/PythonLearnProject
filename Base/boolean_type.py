@@ -22,7 +22,3 @@ print(is_true)
 print(bool(), bool(0),bool(4567), bool("a"), bool(''))
 #каст к типу bool
 
-a, b, x = map(float, input().split())
-res_in = x >= a and x < b
-res_not_in = x <= a or x >= b
-print(res_in,res_not_in)
